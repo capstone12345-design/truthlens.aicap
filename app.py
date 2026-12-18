@@ -34,3 +34,5 @@ if uploaded_file is not None:
             except Exception as error:
                 st.error("The model could not check this image.")
                 st.write("Error:", error)
+
+
